@@ -16,7 +16,7 @@ Passionate about code that looks and feels elegant — both in the terminal and 
 ---
 
 ### 🧰 Tech Stack
-`C++20` • `CMake` • `ncurses` • `SFML` • `OpenGL` • `Xlib` • `Python` • `Linux / Ubuntu 24.04` • `ComfyUI` • `Flux 1dev`
+`C++20` • `CMake` • `ncurses` • `SFML` • `OpenGL` • `Xlib` • `Python` • `Linux / Ubuntu 24.04` • `ComfyUI` • `Flux 1dev` • `SDXL` • `Wan 2.2`
 
 ---
 
